@@ -720,7 +720,7 @@
                 "open_issues": 126,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1828,
+                "stars": 1827,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -1073,7 +1073,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:34:31.892Z",
+    "last_updated": "2026-11-29T14:35:49.447Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list of papers on privacy attacks against machine learning",
