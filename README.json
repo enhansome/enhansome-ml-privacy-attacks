@@ -54,8 +54,8 @@
             "id": 162747292,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T20:02:28Z",
-            "open_issues": 138,
+            "last_commit": "2026-12-02T21:02:24Z",
+            "open_issues": 139,
             "owner": "tensorflow",
             "repo": "privacy",
             "stars": 2043,
@@ -720,7 +720,7 @@
                 "open_issues": 126,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1827,
+                "stars": 1828,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -1073,7 +1073,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:28:06.362Z",
+    "last_updated": "2026-12-03T05:39:39.764Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list of papers on privacy attacks against machine learning",
